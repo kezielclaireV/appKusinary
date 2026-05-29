@@ -1,0 +1,6 @@
+{
+  "name": "Kusinary",
+  "description": "A minimalist Filipino recipe app featuring ingredient checklists, custom recipe uploads, and personalized menus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
